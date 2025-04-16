@@ -17,4 +17,5 @@ git clone https://github.com/Elvich/Simple-Browser.git
 #### 2. Открытие проекта
 Откройте файл `Simple Browser.xcodeproj` в Xcode.
 
+### Вы так же можете ознакомится с [[архитектурой|Архитектура]] приложения
 
